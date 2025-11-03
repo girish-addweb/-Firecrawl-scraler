@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urls>
+    <url>https://example.com</url>
+    <url>https://httpbin.org</url>
+    <url>https://jsonplaceholder.typicode.com</url>
+    <url>https://httpbin.org/html</url>
+    <url>https://httpbin.org/json</url>
+</urls>

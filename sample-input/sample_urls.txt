@@ -1,0 +1,5 @@
+https://example.com
+https://httpbin.org
+https://jsonplaceholder.typicode.com
+https://httpbin.org/html
+https://httpbin.org/json

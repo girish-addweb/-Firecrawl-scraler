@@ -1,0 +1,2 @@
+URL,Status Code,Title,Meta Description,Content Length,Response Time (ms),Links Count,Images Count,Crawled At,User Agent,Proxy Used,Is Duplicate,Has Error,Error Reason
+"https://theorangebyte.addwebprojects.com/blog/","0","","","0","4318","0","0","2025-10-15T13:56:19.931607700","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36","http://127.0.0.1:8081","No","Yes","TIMEOUT - Page took too long to load"

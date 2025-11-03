@@ -1,0 +1,50 @@
+# Enhanced FireCrawl Scraper - Example Configurations
+
+## Example 1: Basic Single URL Crawl
+url: "https://example.com"
+maxDiscoveryDepth: 2
+limit: 50
+headless: true
+delay: 1.0
+outputDirectory: "basic-crawl"
+formats:
+  - "markdown"
+
+## Example 2: Entire Site Crawl with Proxy
+url: "https://docs.example.com"
+crawlerMode: "entire_site"
+maxDiscoveryDepth: 3
+limit: 200
+onlyInternalLinks: true
+ignoreDuplicates: true
+proxy: "http://127.0.0.1:8080"
+antiDetection: true
+rotateUserAgent: true
+randomDelay: true
+headless: false
+outputDirectory: "site-crawl"
+formats:
+  - "markdown"
+  - "html"
+reportFormat: "html"
+
+## Example 3: CSV Input with Screenshots
+inputType: "csv_file"
+csvFile: "sample-input/sample_urls.csv"
+crawlerMode: "single_page"
+saveScreenshots: true
+saveRawHtml: true
+outputDirectory: "csv-crawl"
+formats:
+  - "markdown"
+  - "json"
+
+## Example 4: Sitemap Crawl
+inputType: "sitemap_url"
+sitemapUrl: "https://example.com/sitemap.xml"
+crawlerMode: "custom_urls"
+maxDiscoveryDepth: 1
+limit: 100
+antiDetection: true
+headless: true
+outputDirectory: "sitemap-crawl"

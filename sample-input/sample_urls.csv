@@ -1,0 +1,6 @@
+URL,Title,Description
+https://example.com,Example Domain,Example domain for testing
+https://httpbin.org,HTTPBin,HTTP testing service
+https://jsonplaceholder.typicode.com,JSONPlaceholder,Fake REST API for testing
+https://httpbin.org/html,HTMLBin HTML,Simple HTML page for testing
+https://httpbin.org/json,HTTPBin JSON,JSON response endpoint
